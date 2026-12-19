@@ -1,430 +1,93 @@
 
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema de Control de Inventario</title>
+<!-- SECCIÓN CONTACTO -->
+<section id="contacto" class="contacto py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Contáctanos</h2>
 
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <div class="row g-4">
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f7fa;
-            color: #333;
-            scroll-behavior: smooth;
-        }
+            <!-- FORMULARIO -->
+            <div class="col-md-8">
+                <div class="card shadow p-4 h-100">
 
-        .navbar {
-            background-color: #123b5d;
-        }
+                    <form action="mailto:yuleidimarilyn@gmail.com"
+                          method="post" enctype="text/plain">
 
-        .navbar-brand, .nav-link {
-            color: white !important;
-        }
+                        <div class="mb-3">
+                            <label class="form-label">Nombre completo</label>
+                            <input type="text" name="nombre"
+                                class="form-control"
+                                placeholder="Escribe tu nombre" required>
+                        </div>
 
-        .nav-link:hover {
-            color: #8bd3ff !important;
-        }
+                        <div class="mb-3">
+                            <label class="form-label">Correo electrónico</label>
+                            <input type="email" name="correo"
+                                class="form-control"
+                                placeholder="ejemplo@correo.com" required>
+                        </div>
 
-        .inicio {
-            background: linear-gradient(120deg, #123b5d, #2879a8);
-            color: white;
-            padding: 65px 20px;
-        }
+                        <div class="mb-3">
+                            <label class="form-label">Asunto</label>
+                            <input type="text" name="asunto"
+                                class="form-control"
+                                placeholder="Escribe el asunto" required>
+                        </div>
 
-        .inicio img {
-            width: 100%;
-            max-height: 330px;
-            object-fit: cover;
-            border-radius: 12px;
-        }
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea name="mensaje"
+                                class="form-control" rows="5"
+                                placeholder="Escribe tu mensaje"
+                                required></textarea>
+                        </div>
 
-        h2 {
-            color: #123b5d;
-            font-weight: bold;
-            margin-bottom: 25px;
-        }
-
-        .card {
-            border: none;
-            border-radius: 12px;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 18px rgba(0,0,0,0.15);
-        }
-
-        .card img {
-            height: 190px;
-            object-fit: cover;
-        }
-
-        .btn-primary {
-            background-color: #176b9c;
-            border: none;
-        }
-
-        .btn-primary:hover {
-            background-color: #10476b;
-        }
-
-        section {
-            padding: 55px 0;
-        }
-
-        .imagen-inventario {
-            width: 100%;
-            border-radius: 12px;
-        }
-
-        .contacto {
-            background-color: #e8f1f7;
-        }
-
-        footer {
-            background-color: #123b5d;
-            color: white;
-            padding: 25px;
-            text-align: center;
-        }
-
-        footer a {
-            color: #8bd3ff;
-            text-decoration: none;
-        }
-
-        @media (max-width: 768px) {
-            .inicio {
-                text-align: center;
-                padding: 40px 15px;
-            }
-
-            .inicio img {
-                margin-top: 20px;
-            }
-
-            section {
-                padding: 35px 0;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- ENCABEZADO Y MENÚ -->
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark">
-            <div class="container">
-                <a class="navbar-brand fw-bold" href="#inicio">
-                    Control de Inventario
-                </a>
-
-                <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#menu">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="#inicio">Inicio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#nosotros">Quiénes Somos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#servicios">Servicios</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#video">Video</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contacto">Contacto</a>
-                        </li>
-                    </ul>
+                        <button type="submit" class="btn btn-primary">
+                            Enviar mensaje
+                        </button>
+                    </form>
                 </div>
             </div>
-        </nav>
-    </header>
 
-    <main>
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <div class="col-md-4">
+                <div class="card shadow p-4 h-100">
 
-        <!-- INICIO -->
-        <section class="inicio" id="inicio">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-md-6">
-                        <h1 class="fw-bold">
-                            Sistema de Control de Inventario
-                        </h1>
-                        <p class="lead">
-                            Una herramienta que permite organizar,
-                            registrar y controlar los productos de
-                            manera sencilla y eficiente.
-                        </p>
-                        <a href="#servicios" class="btn btn-light">
-                            Conocer más
-                        </a>
-                    </div>
-
-                    <div class="col-md-6">
-                        <img src="imagenes/banner-inventario.png"
-                            alt="Control de inventario mediante tecnología">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- QUIÉNES SOMOS -->
-        <section id="nosotros">
-            <div class="container">
-                <h2 class="text-center">¿Quiénes Somos?</h2>
-
-                <div class="row align-items-center">
-                    <div class="col-md-6 mb-3">
-                        <img src="imagenes/inventario.png"
-                            alt="Organización de productos en inventario"
-                            class="imagen-inventario">
-                    </div>
-
-                    <div class="col-md-6">
-                        <p>
-                            Somos una propuesta orientada a mejorar
-                            la organización y el control de los
-                            productos dentro de un negocio.
-                        </p>
-
-                        <p>
-                            Nuestro objetivo es facilitar el registro
-                            de entradas y salidas, mantener la
-                            información ordenada y ayudar a reducir
-                            errores en la administración del inventario.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICIOS -->
-        <section id="servicios" class="bg-light">
-            <div class="container">
-                <h2 class="text-center">Nuestros Servicios</h2>
-
-                <div class="row g-4">
-
-                    <div class="col-md-4">
-                        <article class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Registro de productos</h5>
-                                <p class="card-text">
-                                    Permite registrar los productos
-                                    y mantener organizada su información.
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-4">
-                        <article class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Control de existencias</h5>
-                                <p class="card-text">
-                                    Facilita la revisión de las cantidades
-                                    disponibles en el inventario.
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-4">
-                        <article class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Entradas de productos</h5>
-                                <p class="card-text">
-                                    Ayuda a llevar un registro de los
-                                    productos que ingresan al negocio.
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-4">
-                        <article class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Salidas de productos</h5>
-                                <p class="card-text">
-                                    Permite controlar los productos
-                                    que salen del inventario.
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-4">
-                        <article class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Organización</h5>
-                                <p class="card-text">
-                                    Mantiene los datos de los productos
-                                    de forma clara y ordenada.
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="col-md-4">
-                        <article class="card h-100">
-                            <div class="card-body">
-                                <h5 class="card-title">Consulta de información</h5>
-                                <p class="card-text">
-                                    Facilita la consulta de los datos
-                                    relacionados con el inventario.
-                                </p>
-                            </div>
-                        </article>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- IMPORTANCIA -->
-        <section>
-            <div class="container">
-                <article class="text-center">
-                    <h2>Importancia del Control de Inventario</h2>
+                    <h3 class="text-primary mb-4">
+                        Información de contacto
+                    </h3>
 
                     <p>
-                        Un buen control de inventario ayuda a conocer
-                        los productos disponibles, evitar pérdidas,
-                        organizar las actividades y mejorar la
-                        administración de un negocio.
+                        <strong>Correo:</strong><br>
+                        <a href="mailto:yuleidimarilyn@gmail.com">
+                            yuleidimarilyn@gmail.com
+                        </a>
                     </p>
-                </article>
-            </div>
-        </section>
 
-        <!-- VIDEO -->
-        <section id="video" class="bg-light">
-            <div class="container">
-                <h2 class="text-center">Conoce más sobre los inventarios</h2>
+                    <p>
+                        <strong>Teléfono:</strong><br>
+                        <a href="tel:NUMERO_AUTORIZADO">
+                            NUMERO_AUTORIZADO
+                        </a>
+                    </p>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        <div class="ratio ratio-16x9">
-                            <iframe
-                                src="https://www.youtube.com/embed/E91nhVsCv3c"
-                                title="Video sobre control de inventarios"
-                                allowfullscreen>
-                            </iframe>
-                        </div>
-                    </div>
+                    <p>
+                        <strong>Dirección:</strong><br>
+                        Ecuador
+                    </p>
+
+                    <p>
+                        <strong>Facebook:</strong><br>
+                        <a href="https://www.facebook.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Visitar Facebook
+                        </a>
+                    </p>
+
                 </div>
             </div>
-        </section>
 
-        <!-- CONTACTO -->
-        <section id="contacto" class="contacto">
-            <div class="container">
-                <h2 class="text-center">Contáctanos</h2>
+        </div>
+    </div>
+</section>
 
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-
-                        <div class="card shadow p-4">
-                            <p class="text-center">
-                                Si tienes alguna consulta o deseas
-                                obtener más información, puedes
-                                comunicarte con nosotros.
-                            </p>
-
-                            <p class="text-center">
-                                <strong>Correo electrónico:</strong>
-                                <a href="mailto:yuleidimarilyn@gmail.com">
-                                    yuleidimarilyn@gmail.com
-                                </a>
-                            </p>
-
-                            <form action="mailto:yuleidimarilyn@gmail.com"
-                                method="post" enctype="text/plain">
-
-                                <div class="mb-3">
-                                    <label class="form-label">Nombre</label>
-                                    <input type="text" name="nombre"
-                                        class="form-control"
-                                        placeholder="Escribe tu nombre"
-                                        required>
-                                </div>
-
-                                <div class="mb-3">
-                                    <label class="form-label">
-                                        Correo electrónico
-                                    </label>
-                                    <input type="email" name="correo"
-                                        class="form-control"
-                                        placeholder="Escribe tu correo"
-                                        required>
-                                </div>
-
-                                <div class="mb-3">
-                                    <label class="form-label">Asunto</label>
-                                    <input type="text" name="asunto"
-                                        class="form-control"
-                                        placeholder="Asunto del mensaje"
-                                        required>
-                                </div>
-
-                                <div class="mb-3">
-                                    <label class="form-label">Mensaje</label>
-                                    <textarea name="mensaje"
-                                        class="form-control" rows="4"
-                                        placeholder="Escribe tu mensaje"
-                                        required></textarea>
-                                </div>
-
-                                <button type="submit"
-                                    class="btn btn-primary w-100">
-                                    Enviar mensaje
-                                </button>
-                            </form>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- INFORMACIÓN ADICIONAL -->
-        <aside class="container text-center py-4">
-            <h5>Control de inventario para una mejor organización</h5>
-            <p>
-                La tecnología facilita el manejo de la información
-                y contribuye a mejorar los procesos de un negocio.
-            </p>
-        </aside>
-
-    </main>
-
-    <!-- PIE DE PÁGINA -->
-    <footer>
-        <p class="mb-1">
-            © 2026 Sistema de Control de Inventario
-        </p>
-        <p class="mb-1">Desarrollado por Marilyn Intriago</p>
-        <a href="mailto:yuleidimarilyn@gmail.com">
-            Contáctanos por correo
-        </a>
-    </footer>
-
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-</html>
